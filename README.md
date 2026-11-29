@@ -1,2 +1,4 @@
-# LAVILLE-Lou_Portefolio
-Un portefolio compilant les programme que j'ai développé 
+# LAVILLE-Lou\_Portefolio
+
+Un portefolio compilant les programmes que j'ai développé
+
